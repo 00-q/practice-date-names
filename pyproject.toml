@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "practice-date-names"
+version = "0.2.0"
+description = "Month and weekday names in several languages, and dates written out. A practice project of GitRanks."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+date-names = "date_names.cli:main"
+
+[tool.setuptools]
+packages = ["date_names"]
+package-data = { date_names = ["names.json"] }
